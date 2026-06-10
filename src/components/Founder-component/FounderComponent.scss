@@ -1,0 +1,181 @@
+@use "../../styles/variables" as *;
+
+.FounderComponentSection {
+  margin: 0 auto;
+  width: 1300px;
+}
+
+.title {
+  font-weight: 300;
+  font-size: 24px;
+  letter-spacing: -2.16px;
+  line-height: 79.2px;
+}
+
+.dowloadsCount,
+.customersCount,
+.fortuneCount {
+  font-weight: 300;
+  font-size: 84.9px;
+  line-height: 99px;
+  letter-spacing: -2.7px;
+}
+
+.fortuneCount {
+  margin-bottom: 20px;
+}
+
+.dowloadsText,
+.customersText {
+  font-weight: 400;
+  font-size: 15.8px;
+  line-height: 15.75px;
+  letter-spacing: 0%;
+  color: $color-text-muted;
+}
+
+.fortuneText {
+  font-weight: 400;
+  font-size: 25.2px;
+  line-height: 25.2px;
+  letter-spacing: 0%;
+  color: $color-text-muted;
+  margin-left: 20px;
+}
+
+.founderImage {
+  width: 420px;
+  height: 420px;
+  top: 100px;
+  left: 64px;
+  border-radius: 12px;
+}
+
+.titleWords {
+  font-size: 42.9px;
+  line-height: 57.6px;
+  letter-spacing: -0.48px;
+}
+
+.words {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.4px;
+  margin-top: 13px;
+  margin-bottom: 13px;
+  color: $color-text-muted;
+}
+
+.signature {
+  font-family: $font-signature;
+  font-weight: 400;
+  font-size: 72px;
+  line-height: 108px;
+  letter-spacing: -1.44px;
+  font-style: italic;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.underSignature {
+  font-family: $font-underSignature;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 18.2px;
+  letter-spacing: 0.39px;
+  display: flex;
+  justify-content: flex-end;
+  color: $color-text-muted;
+}
+
+.fortune {
+  display: flex;
+  align-items: flex-end;
+}
+
+.stats {
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.founderSection {
+  display: flex;
+  justify-content: space-between;
+}
+
+.founderWords {
+  width: 620px;
+}
+
+.title h1 {
+  font-weight: 300;
+}
+
+@media (max-width: $bp-tablet) {
+  .FounderComponentSection {
+    width: 100%;
+    padding: 0 24px;
+    box-sizing: border-box;
+  }
+
+  .title h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 48px;
+  }
+
+  .fortune {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fortuneText {
+    margin-left: 0;
+    font-size: 18px;
+  }
+
+  .dowloadsCount,
+  .customersCount,
+  .fortuneCount {
+    font-size: 52px;
+    line-height: 1.1;
+  }
+
+  .founderSection {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .founderImage {
+    width: 100%;
+    height: auto;
+  }
+
+  .founderWords {
+    width: 100%;
+  }
+
+  .titleWords {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .words {
+    font-size: 16px;
+  }
+
+  .signature {
+    font-size: 48px;
+    line-height: 1.2;
+  }
+}
